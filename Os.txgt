@@ -1,0 +1,132 @@
+A process is an independent program in execution with its own memory space
+Each process has:
+
+Code segment (text)
+Data segment
+Stack
+Heap
+
+
+Process creation involves:
+
+Allocation of resources
+Memory mapping
+Process control block (PCB) creation
+
+
+Threads:
+
+Lightweight units of execution within a process
+Threads share the same memory space within a process
+Types:
+
+User-level threads
+Kernel-level threads
+
+
+Thread management involves:
+
+Context switching
+Thread scheduling
+Priority management
+
+
+
+2. Memory Management
+Memory Allocation Strategies:
+
+Contiguous allocation
+Paging
+Segmentation
+Virtual memory techniques
+
+Key Concepts:
+
+Address translation
+Memory protection
+Demand paging
+Page replacement algorithms (LRU, FIFO)
+Thrashing prevention
+
+
+3. Synchronization Mechanisms
+Fundamental Synchronization Primitives:
+
+Mutex locks
+Semaphores
+Condition variables
+Spinlocks
+
+
+Challenges:
+
+Deadlock prevention
+Race conditions
+Priority inversion
+Starvation mitigation
+
+
+
+
+
+//
+
+Process Overview
+A process is an instance of a computer program that is being executed. It represents an independent unit of work with its own unique memory space and system resources.
+Memory Segments of a Process
+
+Code Segment (Text Segment)
+
+Contains the compiled machine code of the program
+Read-only memory segment
+Shared among multiple instances of the same program
+Typically read-executable, but not writable
+Stores instructions to be executed by the CPU
+
+
+Data Segment:-
+
+Stores global and static variables
+Divided into two parts:
+
+Initialized data segment: Contains variables with predefined values
+Uninitialized data segment (BSS): Contains variables not explicitly initialized
+
+
+Writable memory segment
+Holds program's global state
+
+
+Stack Segment:-
+
+Used for temporary data storage
+Supports function call mechanism
+Stores:
+
+Local variables
+Function parameters
+Return addresses
+Function call context
+
+
+Grows downward in memory
+Managed automatically by the compiler
+Uses Last-In-First-Out (LIFO) principle
+
+
+Heap Segment:-
+
+Dynamic memory allocation area
+Used for runtime memory allocation
+Manually managed by programmer (in languages like C/C++)
+Grows upward in memory
+Supports:
+
+Dynamic memory requests
+Object creation
+Runtime memory expansion
+
+
+
+
+

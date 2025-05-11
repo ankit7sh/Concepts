@@ -1,0 +1,85 @@
+C++ Standard Library Containers - Common Functions
+
+
+Ordered Map (std::map)
+
+insert(key, value) - O(log n)
+erase(key) - O(log n)
+find(key) - O(log n)
+count(key) - O(log n)
+at(key) - O(log n)
+[] operator - O(log n)
+begin(), end() - O(1)
+size() - O(1)
+clear() - O(n)
+
+
+Ordered Set (std::set)
+
+insert(value) - O(log n)
+erase(value) - O(log n)
+find(value) - O(log n)
+count(value) - O(log n)
+begin(), end() - O(1)
+size() - O(1)
+clear() - O(n)
+
+Unordered Map (std::unordered_map)
+
+insert(key, value) - O(1) average, O(n) worst
+erase(key) - O(1) average, O(n) worst
+find(key) - O(1) average, O(n) worst
+count(key) - O(1) average, O(n) worst
+at(key) - O(1) average, O(n) worst
+[] operator - O(1) average, O(n) worst
+begin(), end() - O(1)
+size() - O(1)
+clear() - O(n)
+
+Unordered Set (std::unordered_set)
+
+insert(value) - O(1) average, O(n) worst
+erase(value) - O(1) average, O(n) worst
+find(value) - O(1) average, O(n) worst
+count(value) - O(1) average, O(n) worst
+begin(), end() - O(1)
+size() - O(1)
+clear() - O(n)
+
+Vector (std::vector)
+
+push_back(value) - O(1) amortized
+pop_back() - O(1)
+insert(position, value) - O(n)
+erase(position) - O(n)
+at(index) - O(1)
+[] operator - O(1)
+size() - O(1)
+clear() - O(n)
+resize() - O(n)
+begin(), end() - O(1)
+
+Queue (std::queue)
+
+push(value) - O(1)
+pop() - O(1)
+front() - O(1)
+back() - O(1)
+size() - O(1)
+empty() - O(1)
+
+Stack (std::stack)
+
+push(value) - O(1)
+pop() - O(1)
+top() - O(1)
+size() - O(1)
+empty() - O(1)
+
+Priority Queue (std::priority_queue)
+
+push(value) - O(log n)
+pop() - O(log n)
+top() - O(1)
+size() - O(1)
+empty() - O(1)
